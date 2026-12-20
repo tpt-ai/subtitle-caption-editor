@@ -2,7 +2,7 @@
   // ---- Demo limits & config ----
   var MAX_SECONDS = 60;
   var MAX_CUES = 10;
-  var BUY_URL = "https://YOURNAME.gumroad.com/l/caption-editor"; // TODO: replace with real Gumroad link
+  var BUY_URL = "https://tpt12.gumroad.com/l/subcap";
 
   var $ = function (id) { return document.getElementById(id); };
   var video = $("video"), caption = $("caption"), seek = $("seek");
