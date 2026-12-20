@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caption Editor – Free Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Caption Editor <span class="tag">FREE DEMO</span></h1>
+  <a class="buy" id="buyTop" href="#" target="_blank" rel="noopener">Buy the full version</a>
+</header>
+
+<main>
+  <section class="player">
+    <div class="stage" id="stage">
+      <video id="video" playsinline></video>
+      <div class="caption" id="caption"></div>
+      <div class="wm">DEMO · Caption Editor</div>
+    </div>
+    <div class="controls">
+      <button id="play">▶ Play</button>
+      <input type="range" id="seek" min="0" max="60" step="0.1" value="0">
+      <span id="time">0.0 / 60.0s</span>
+    </div>
+    <div class="row">
+      <label class="file">Load a clip (stays in your browser)
+        <input type="file" id="file" accept="video/*,audio/*">
+      </label>
+      <span class="hint" id="clipInfo">No clip loaded – using a 60 s blank timeline.</span>
+    </div>
+  </section>
+
+  <section class="editor">
+    <div class="row between">
+      <h2>Cues <small id="count"></small></h2>
+      <button id="add">+ Add cue at playhead</button>
+    </div>
+    <div id="cues"></div>
+    <p class="limit" id="limitMsg"></p>
+
+    <h2>Export</h2>
+    <div class="row wrap">
+      <button id="exportTxt">Download watermarked .txt</button>
+      <button class="locked" data-feature="SRT export">🔒 Export .SRT</button>
+      <button class="locked" data-feature="VTT export">🔒 Export .VTT</button>
+      <button class="locked" data-feature="Caption styles">🔒 Styles &amp; fonts</button>
+      <button class="locked" data-feature="Unlimited length">🔒 Unlimited length</button>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="box">
+    <h3 id="mTitle">Full version feature</h3>
+    <p>The full version includes unlimited clip length and cues, SRT &amp; VTT export with no watermark, and caption styles.</p>
+    <a class="buy" id="buyModal" href="#" target="_blank" rel="noopener">Buy the full version</a>
+    <button id="mClose">Keep using the demo</button>
+  </div>
+</div>
+
+<footer>Free demo: max 60 s and 10 cues, watermarked. Nothing is uploaded – all editing happens in your browser.</footer>
+<script src="app.js"></script>
+</body>
+</html>
