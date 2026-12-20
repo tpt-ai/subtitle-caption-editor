@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px system-ui,sans-serif;background:#12141a;color:#e8eaf0}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:#1b1e27}
+h1{font-size:20px;margin:0}h2{font-size:16px;margin:16px 0 8px}
+.tag{font-size:11px;background:#f5a623;color:#000;padding:2px 6px;border-radius:4px;vertical-align:middle}
+main{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px;max-width:1200px;margin:auto}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+.stage{position:relative;background:#000;aspect-ratio:16/9;border-radius:8px;overflow:hidden}
+.stage video{width:100%;height:100%;object-fit:contain}
+.caption{position:absolute;left:5%;right:5%;bottom:12%;text-align:center;font-size:clamp(14px,2.6vw,26px);color:#fff;text-shadow:0 0 4px #000,0 0 4px #000;white-space:pre-wrap}
+.wm{position:absolute;top:8px;right:10px;font-size:12px;opacity:.7;background:rgba(0,0,0,.5);padding:2px 8px;border-radius:4px}
+.controls,.row{display:flex;gap:10px;align-items:center;margin-top:10px}
+.controls input{flex:1}.between{justify-content:space-between}.wrap{flex-wrap:wrap}
+button,.buy{background:#3b82f6;color:#fff;border:0;border-radius:6px;padding:8px 12px;cursor:pointer;font:inherit;text-decoration:none}
+button:hover,.buy:hover{filter:brightness(1.1)}
+button.locked{background:#2a2e3a;color:#aab}
+.buy{background:#ff90e8;color:#000;font-weight:600}
+.file{background:#2a2e3a;padding:8px 12px;border-radius:6px;cursor:pointer}.file input{display:none}
+.hint,.limit,small{color:#9aa}.limit{min-height:1.2em;color:#f5a623}
+.cue{display:grid;grid-template-columns:70px 70px 1fr auto;gap:6px;margin-bottom:6px}
+.cue input,.cue textarea{background:#1b1e27;color:#fff;border:1px solid #333;border-radius:4px;padding:6px;font:inherit}
+.cue textarea{height:38px;resize:vertical}
+.cue .del{background:#4a2530}
+.cue.active input,.cue.active textarea{border-color:#3b82f6}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center}
+.modal[hidden]{display:none}
+.box{background:#1b1e27;padding:24px;border-radius:10px;max-width:380px;display:flex;flex-direction:column;gap:12px}
+.box h3{margin:0}.box p{margin:0}
+footer{text-align:center;color:#778;padding:20px;font-size:13px}
