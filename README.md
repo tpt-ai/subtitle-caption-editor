@@ -2,7 +2,7 @@
 
 Browser-based caption/subtitle editor. Static HTML/CSS/JS, no backend, works on GitHub Pages. Everything runs locally in the browser; clips are never uploaded.
 
-**[Buy the full version](https://tpt12.gumroad.com/l/subcap)** <!-- TODO: real Gumroad link (also set BUY_URL in app.js) -->
+**[Buy the full version](https://tpt12.gumroad.com/l/subcap)**
 
 ## Free vs paid
 
