@@ -21,7 +21,7 @@ Open `index.html` in a browser (no build step). Or serve it: `python -m http.ser
 
 ## Deploy
 
-Not deployed. When ready: push this folder to a public repo and enable GitHub Pages. Replace `BUY_URL` in `app.js` first. The paid source must never go in the public repo.
+Live on GitHub Pages: https://tpt-ai.github.io/subtitle-caption-editor/ . Deploys from `master` through `.github/workflows/pages.yml`. The paid source is not in this repo.
 
 ## Licence
 
